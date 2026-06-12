@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "legendaryz1",
+  "version": "${version}",
+  "name": "Legendaryz1",
+  "description": "Adds legendary weapons and armor together with their crafting recipes.",
+  "authors": [
+    "Stone"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/legendaryz1/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.Stone.legendaryz1.Legendaryz1"
+    ],
+    "client": [
+      "com.Stone.legendaryz1.client.Legendaryz1Client"
+    ],
+    "fabric-datagen": [
+      "com.Stone.legendaryz1.client.Legendaryz1DataGenerator"
+    ]
+  },
+  "mixins": [
+    "legendaryz1.mixins.json",
+    {
+      "config": "legendaryz1.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

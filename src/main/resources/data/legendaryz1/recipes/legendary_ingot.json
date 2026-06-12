@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:diamond" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:redstone" }
+  ],
+  "result": {
+    "item": "legendaryz1:legendary_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# Fabric / Loom
+run/
+.fabric/
+src/main/generated/
+
+# Eclipse
+*.launch
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# macOS
+*.DS_Store
+
+# Misc
+bin/

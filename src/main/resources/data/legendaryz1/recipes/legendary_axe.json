@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LL",
+    "LS",
+    " S"
+  ],
+  "key": {
+    "L": { "item": "legendaryz1:legendary_ingot" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "legendaryz1:legendary_axe",
+    "count": 1
+  }
+}
